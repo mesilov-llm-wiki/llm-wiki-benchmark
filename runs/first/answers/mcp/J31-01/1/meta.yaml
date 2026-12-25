@@ -1,0 +1,17 @@
+variant: mcp
+scenario: J31-01
+repeat: 1
+started: '2026-12-25T12:29:21+00:00'
+finished: '2026-12-25T12:30:01+00:00'
+failures: []
+rejected: 0
+seconds: 35.4
+characters: 1310
+model: glm-5.4
+tool_calls: 1
+tools_used:
+- mcp__wiki__wiki_overview
+raw_calls: 0
+tokens:
+  input: 14530
+  output: 1467

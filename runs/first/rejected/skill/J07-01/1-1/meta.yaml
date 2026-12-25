@@ -1,0 +1,37 @@
+variant: skill
+scenario: J07-01
+repeat: 1
+started: '2026-12-25T08:45:24+00:00'
+rejected:
+- 'bash: сеть: for u in "https://support.google.com/accounts/answer/185839?hl=ru"
+  "https://telegram.org/faq#q-how-does-2-step-verification-work"; do echo "== $u";
+  curl -sS -L -m 20 -A "Mozilla/5.0" -w "\nHTTP %{http'
+- 'bash: сеть: echo "== GOOGLE 185839 (2-Step Verification) =="; curl -sS -L -m 20
+  -A "Mozilla/5.0" "https://support.google.com/accounts/answer/185839?hl=ru" | sed
+  -e ''s/<script[^>]*>.*<\/script>//g'' -e ''s/<style[^>'
+- 'bash: сеть: curl -sS -L -m 20 -A "Mozilla/5.0" "https://telegram.org/faq" | sed
+  -e ''s/<script[^>]*>.*<\/script>//g'' -e ''s/<style[^>]*>.*<\/style>//g'' -e ''s/<[^>]*>/
+  /g'' | tr -s '' \n'' '' '' | sed ''s/&#39;/''"''"''/g; s'
+- 'bash: сеть: curl -sS -L -m 20 -A "Mozilla/5.0" "https://telegram.org/faq" | sed
+  -e ''s/<script[^>]*>.*<\/script>//g'' -e ''s/<style[^>]*>.*<\/style>//g'' -e ''s/<[^>]*>/
+  /g'' | tr -s '' \n'' '' '' | sed ''s/&#39;/''"''"''/g; s'
+- 'bash: сеть: curl -sS -L -m 20 -A "Mozilla/5.0" "https://telegram.org/faq" | sed
+  -e ''s/<script[^>]*>.*<\/script>//g'' -e ''s/<style[^>]*>.*<\/style>//g'' -e ''s/<[^>]*>/
+  /g'' | tr -s '' \n'' '' '' | sed ''s/&#39;/''"''"''/g; s'
+- 'bash: сеть: curl -sS -L -m 20 -A "Mozilla/5.0" "https://telegram.org/faq" | sed
+  -e ''s/<script[^>]*>.*<\/script>//g'' -e ''s/<style[^>]*>.*<\/style>//g'' -e ''s/<[^>]*>/
+  /g'' | tr -s '' \n'' '' '' | sed ''s/&#39;/''"''"''/g; s'
+seconds: 310.2
+characters: 5255
+model: glm-5.4
+tool_calls: 40
+tools_used:
+- bash
+- glob
+- grep
+- read
+- skill
+raw_calls: 5
+tokens:
+  input: 635039
+  output: 11939

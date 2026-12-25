@@ -1,0 +1,28 @@
+# Одинаково для всех вариантов: модель, без веба и субагентов.
+- id: llm-pi-ai
+  config:
+    providers:
+      zai:
+        apiKeyEnv: ZAI_API_KEY
+        baseURL: https://api.z.ai/api/coding/paas/v4
+        reasoning: high
+        models:
+          - id: glm-5.4
+- id: agent-default-model
+  config:
+    provider: zai
+    model: glm-5.4
+- {id: web, disabled: true}
+- {id: web-search-deepseek, disabled: true}
+- {id: web-deepseek-api, disabled: true}
+- {id: web-fetch-http, disabled: true}
+- {id: tool-web, disabled: true}
+- {id: tool-agent-team, disabled: true}
+- {id: tool-subagent-control, disabled: true}
+- {id: tool-subagent, disabled: true}
+- {id: tool-subagent-fork, disabled: true}
+- {id: tool-workflow, disabled: true}
+- {id: tool-plugin-manager, disabled: true}
+# Без предела: иначе длинный результат уходит в файл, доступный только варианту skill.
+- id: spill-policy
+  config: {}

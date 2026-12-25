@@ -1,0 +1,22 @@
+variant: skill
+scenario: J32-02
+repeat: 1
+started: '2026-12-25T09:05:38+00:00'
+finished: '2026-12-25T09:09:04+00:00'
+failures:
+- time: '2026-12-25T09:05:18+00:00'
+  error: нет ответа за 600 с
+rejected: 0
+seconds: 200.5
+characters: 3651
+model: glm-5.4
+tool_calls: 21
+tools_used:
+- bash
+- grep
+- read
+- skill
+raw_calls: 0
+tokens:
+  input: 235586
+  output: 7150

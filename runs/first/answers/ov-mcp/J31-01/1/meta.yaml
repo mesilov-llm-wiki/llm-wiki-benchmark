@@ -1,0 +1,26 @@
+variant: ov-mcp
+scenario: J31-01
+repeat: 1
+started: '2026-12-25T11:04:26+00:00'
+finished: '2026-12-25T11:13:56+00:00'
+failures:
+- time: '2026-12-25T11:04:06+00:00'
+  error: нет ответа за 600 с
+rejected: 0
+seconds: 556.0
+characters: 2734
+model: glm-5.4
+tool_calls: 21
+tools_used:
+- list_mcp_resource_templates
+- list_mcp_resources
+- mcp__ov-mcp-server__glob
+- mcp__ov-mcp-server__grep
+- mcp__ov-mcp-server__list
+- mcp__ov-mcp-server__read
+- mcp__ov-mcp-server__tree
+- skill
+raw_calls: 0
+tokens:
+  input: 767598
+  output: 24784

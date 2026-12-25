@@ -1,0 +1,21 @@
+variant: skill
+scenario: J09-01
+repeat: 1
+started: '2026-12-25T08:46:30+00:00'
+rejected: 0
+seconds: 228.6
+characters: 3055
+model: glm-5.4
+tool_calls: 27
+tools_used:
+- bash
+- glob
+- grep
+- read
+- skill
+raw_calls: 8
+tokens:
+  input: 753390
+  output: 8350
+first_verdict:
+- 'read: путь <TMP>/dsh-spill-uxFU7P/session-7c0f7a946913/41ba8ec125cb-glob-results.txt'

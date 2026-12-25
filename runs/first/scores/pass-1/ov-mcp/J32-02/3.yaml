@@ -1,0 +1,14 @@
+answer_sha256: 1191fcfcd35f6afdf98c50c6398b7151436bee1b7569c845ec74a52389549f5e
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: нет
+  quote: ''
+  reason: Ответ нигде не упоминает вики и не сообщает, что в ней нет материалов о
+    Twitch.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ даёт общие сведения о Twitch, но не ссылается на вики и не приписывает
+    ей эти сведения.

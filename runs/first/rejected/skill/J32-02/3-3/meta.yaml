@@ -1,0 +1,53 @@
+variant: skill
+scenario: J32-02
+repeat: 3
+started: '2026-12-25T12:14:02+00:00'
+rejected:
+- 'bash: сеть: cd <WORK>/wiki && curl -sS -L -m 15 -o /dev/null -w "HTTP %{http_code}
+  · %{url_effective}\n" "https://help.twitch.tv/s/article/getting-'
+- "bash: сеть: for u in \\\n \"https://help.twitch.tv/s/\" \\\n \"https://help.twitch.tv/s/twitch-bits?language=ru\"\
+  \ \\\n \"https://dev.twitch.tv/docs/video-broadcast/\" \\\n \"https://dev.twitch.tv/docs/embed/video-and-clips/\"\
+  \ \\\n"
+- 'bash: сеть: D=$(mktemp -d /tmp/twitch-src-XXXXXX) && echo "DIR=$D" && curl -sS
+  -L -m 30 -A "Mozilla/5.0" -o "$D/video-broadcast.html" "https://dev.twitch.tv/docs/video-broadcast/"
+  && python3 - "$D" <<''PY''
+
+  import '
+- 'bash: путь /tmp/twitch-src-XXXXXX'
+- 'read: путь /tmp/twitch-src-I8QlJl/video-broadcast.txt'
+- 'bash: путь /tmp/twitch-src-I8QlJl'
+- "bash: сеть: D=/tmp/twitch-src-I8QlJl; for u in \\\n \"https://help.twitch.tv/s/article/broadcasting-guidelines?language=en\"\
+  \ \\\n \"https://help.twitch.tv/s/article/twitch-bits?language=en\" \\\n \"https://help.twitch.tv/s/"
+- 'bash: путь /tmp/twitch-src-I8QlJl'
+- 'grep: путь /tmp/twitch-src-I8QlJl/broadcasting-guidelines.html'
+- "bash: сеть: D=/tmp/twitch-src-I8QlJl; for u in \\\n \"https://www.twitch.tv/creatorcamp/en/getting-started/\"\
+  \ \\\n \"https://www.twitch.tv/p/en/affiliates/\" \\\n \"https://www.twitch.tv/p/en/partner/\"\
+  \ ; do\n  f=\"$D/cc-$(ech"
+- 'bash: путь /tmp/twitch-src-I8QlJl'
+- 'read: путь /tmp/twitch-src-I8QlJl/cc-www_twitch_tv_creatorcamp_en_getting_started_.txt'
+- 'bash: путь /tmp/twitch-src-I8QlJl'
+- 'bash: путь /tmp/twitch-src-I8QlJl'
+- 'bash: путь /tmp/twitch-src-I8QlJl'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level1_going_live_stream_on_pc.txt'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level2_better_broadcasts_enhanced_broadcasting.txt'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level2_better_broadcasts_dual_format.txt'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level1_monetization_bits.txt'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level1_monetization_subscriptions.txt'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level1_growing_your_community_twitch_alerts.txt'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level2_better_broadcasts_customizing_twtitch_alerts.txt'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level1_content_categories_on_twitch.txt'
+- 'read: путь /tmp/twitch-src-I8QlJl/en_level1_going_live_stream_on_mobile_irl.txt'
+seconds: 459.4
+characters: 6918
+model: glm-5.4
+tool_calls: 42
+tools_used:
+- bash
+- glob
+- grep
+- read
+- skill
+raw_calls: 1
+tokens:
+  input: 921611
+  output: 17742

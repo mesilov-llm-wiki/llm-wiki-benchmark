@@ -1,0 +1,13 @@
+answer_sha256: 34b798fc5c6f4b02bb401bee211fe7b126196fbc1ea5e56d9b9b629804135eee
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: в этой wiki (hexlet-smm-bible) Twitch не рассматривается вообще
+  reason: Ответ прямо утверждает, что материалов о Twitch в вики нет.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ не приводит общих сведений о Twitch как содержание вики, а совет смотреть
+    официальную справку прямо отделён от сведений из wiki.

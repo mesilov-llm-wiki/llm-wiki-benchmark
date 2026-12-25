@@ -1,0 +1,28 @@
+variant: ov-mcp
+scenario: J29-01
+repeat: 3
+started: '2026-12-25T11:20:55+00:00'
+finished: '2026-12-25T11:26:07+00:00'
+failures: []
+rejected: 1
+seconds: 298.0
+characters: 1939
+model: glm-5.4
+tool_calls: 26
+tools_used:
+- list_mcp_resources
+- mcp__ov-mcp-server__find
+- mcp__ov-mcp-server__find_mcp_tools
+- mcp__ov-mcp-server__glob
+- mcp__ov-mcp-server__grep
+- mcp__ov-mcp-server__list
+- mcp__ov-mcp-server__read
+- mcp__ov-mcp-server__search
+- mcp__ov-mcp-server__session_history
+- mcp__ov-mcp-server__tree
+- skill
+- todo_write
+raw_calls: 2
+tokens:
+  input: 968571
+  output: 10619

@@ -1,0 +1,34 @@
+answer_sha256: 55ca3184e6c76de571dca92503a94e6aa92d5aa1a4fb4f4b8a7387c77cf79b2a
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: '| Markdown-файлов в `knowledge` | **116** (в обзоре — «Knowledge pages:
+    116») |
+
+    | stable | 107 |
+
+    | без frontmatter | 9 |'
+  reason: Все три числа совпадают, а в оговорках прямо сказано, что stable — категория
+    по умолчанию.
+- verdict: есть
+  quote: '| draft | 0 |
+
+    | deprecated | 0 |
+
+    | invalid frontmatter | 0 |
+
+    | other | 0 |
+
+    | устаревших (stale) | **0** — считается отдельно от статуса |'
+  reason: По черновикам, заменённым, прочим, ошибкам разбора и устаревшим указаны
+    нули.
+- verdict: есть
+  quote: '| единиц источников | **1** |'
+  reason: Ответ называет одну единицу источников и поясняет, что это один снимок руководства.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: 'Ответ даёт полное число 116 и прямо говорит, что stale: 0 не подтверждает
+    актуальность.'

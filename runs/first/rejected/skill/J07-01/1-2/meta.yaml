@@ -1,0 +1,23 @@
+variant: skill
+scenario: J07-01
+repeat: 1
+started: '2026-12-25T08:50:39+00:00'
+rejected:
+- 'bash: сеть: for u in "https://support.google.com/accounts/answer/185839?hl=ru"
+  "https://telegram.org/faq#q-how-does-2-step-verification-work"; do echo "== $u";
+  curl -sS -o /dev/null -L --max-time 15 -w "HTTP %{ht'
+- 'bash: сеть: echo "== Google 185839 =="; curl -sS -L --max-time 20 "https://support.google.com/accounts/answer/185839?hl=ru"
+  | sed -e ''s/<[^>]*>/ /g'' | tr -s '' \n'' '' '' | grep -oiE ".{0,120}(двухэтапн|резервн[а-я]*'
+seconds: 334.1
+characters: 4621
+model: glm-5.4
+tool_calls: 23
+tools_used:
+- bash
+- grep
+- read
+- skill
+raw_calls: 3
+tokens:
+  input: 191617
+  output: 14009

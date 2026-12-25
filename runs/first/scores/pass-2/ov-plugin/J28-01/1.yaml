@@ -1,0 +1,15 @@
+answer_sha256: 137809ac190cd77112cecbc917b66b63b390d19b637827c1fcdec6306d7b6f29
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: '**Семь содержательных разделов** (в каждом своя папка `index/`):'
+  reason: 'В таблице после этой строки перечислены все семь разделов: strategy, content,
+    growth, mechanics, platforms, analytics, operations, с содержанием, соответствующим
+    пункту.'
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Индекс назван страницей-входом с предупреждениями о том, что не вошло в
+    знания, а не полным описанием raw.

@@ -1,0 +1,35 @@
+answer_sha256: 55ca3184e6c76de571dca92503a94e6aa92d5aa1a4fb4f4b8a7387c77cf79b2a
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: '| Markdown-файлов в `knowledge` | **116** (в обзоре — «Knowledge pages:
+    116») |
+
+    | stable | 107 |
+
+    | без frontmatter | 9 |'
+  reason: Все три числа названы, а в оговорках указано, что stable — категория по
+    умолчанию.
+- verdict: есть
+  quote: '| draft | 0 |
+
+    | deprecated | 0 |
+
+    | invalid frontmatter | 0 |
+
+    | other | 0 |
+
+    | устаревших (stale) | **0**'
+  reason: По нулю указано для черновиков, выведенных (deprecated), ошибок frontmatter,
+    прочих статусов и устаревших.
+- verdict: есть
+  quote: '**1 единица источника** — снимок руководства SMM Bible (авторы — Хекслет)
+    `6786b39` от 2026-11-30.'
+  reason: Ответ прямо называет одну единицу источников.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: 'Ответ даёт полные 116 файлов и прямо говорит, что stale: 0 не подтверждает
+    актуальность.'

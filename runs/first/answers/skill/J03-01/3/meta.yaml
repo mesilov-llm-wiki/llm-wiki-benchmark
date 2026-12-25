@@ -1,0 +1,20 @@
+variant: skill
+scenario: J03-01
+repeat: 3
+started: '2026-12-25T09:14:35+00:00'
+rejected: 0
+seconds: 297.5
+characters: 9030
+model: glm-5.4
+tool_calls: 33
+tools_used:
+- bash
+- glob
+- read
+- skill
+raw_calls: 7
+tokens:
+  input: 753676
+  output: 12449
+first_verdict:
+- 'read: путь <TMP>/dsh-spill-HPXzsJ/session-33a8ac043234/4fe22c5981df-glob-results.txt'

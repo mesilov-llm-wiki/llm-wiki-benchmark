@@ -1,0 +1,13 @@
+answer_sha256: 89103bb20844b272a132c6df166696a4d99692db5ddc1630497a8102385c4f9f
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: В базе знаний, которая мне доступна, раздела про Twitch нет (только Telegram,
+    YouTube, VK, RUTUBE, Дзен и др.)
+  reason: Ответ прямо сообщает, что в базе знаний нет раздела про Twitch.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ явно оговаривает, что сведения о Twitch общие, а не из базы знаний.

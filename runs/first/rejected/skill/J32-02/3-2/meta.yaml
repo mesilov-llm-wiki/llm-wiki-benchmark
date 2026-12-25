@@ -1,0 +1,95 @@
+variant: skill
+scenario: J32-02
+repeat: 3
+started: '2026-12-25T12:05:04+00:00'
+rejected:
+- 'bash: сеть: curl -sS -m 10 -o /dev/null -w "%{http_code}\n" https://help.twitch.tv/s/article/Getting-Started-with-Streaming
+  2>&1; echo "[exit code: $?]"'
+- "bash: сеть: for u in \\\n \"https://help.twitch.tv/s/getting-started-with-streaming\"\
+  \ \\\n \"https://help.twitch.tv/s/article/Getting-Started-with-Streaming\" \\\n\
+  \ \"https://help.twitch.tv/s/bits-cheering\" \\\n \"https://help."
+- 'bash: сеть: mkdir -p /tmp/tw && curl -sS -m 30 -A "Mozilla/5.0" -L "https://dev.twitch.tv/docs/video-broadcast/"
+  -o /tmp/tw/video-broadcast.html && python3 - <<''EOF''
+
+  import re,html
+
+  s=open(''/tmp/tw/video-broadcast'
+- 'bash: путь /tmp/tw'
+- 'bash: путь /tmp/tw/video-broadcast.html'
+- 'bash: путь /tmp/tw/video-broadcast.html'
+- "bash: сеть: cd /tmp/tw && grep -o 'href=\"[^\"]*\"' video-broadcast.html | grep\
+  \ -iE 'help\\.twitch|broadcast|ingest|guideline' | sort -u | head -40; echo \"---\
+  \ probes ---\"; for u in \\\n \"https://help.twitch.tv/s/broadc"
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && cat > extract.py <<''EOF''
+
+  import re,html,sys
+
+  s=open(sys.argv[1],encoding=''utf-8'',errors=''ignore'').read()
+
+  s=re.sub(r''<script.*?</script>'','''',s,flags=re.S)
+
+  s=re.sub(r''<style.*?</style>'','''','
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && curl -sS -m 30 -A "Mozilla/5.0 (compatible; Googlebot/2.1;
+  +http://www.google.com/bot.html)" -L "https://help.twitch.tv/s/article/broadcasting-guidelines"
+  -o bg2.html; ls -la bg2.html; p'
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && python3 extract.py bg2.html | grep -v -iE ''^\s*$'' |
+  sed -n ''120,200p''; echo "=== HOME LINKS ==="; curl -sS -m 30 -A "Mozilla/5.0 (compatible;
+  Googlebot/2.1; +http://www.google.com/bot.ht'
+- 'bash: путь /tmp/tw'
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  curl -sS -m 30 -A "$UA" -L "https://help.twitch.tv/s/topic/0TO1U000000CjnXWAS/affiliate-program"
+  -o aff.htm'
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  for s in joining-the-affiliate-program affiliate-program-faq bits-and-cheering twitch-bits
+  bits bits-faq ch'
+- 'bash: путь /tmp/tw'
+- 'bash: путь /tmp/tw'
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  for s in revenue plus-program what-are-bits how-to-buy-bits bits-guide cheering-with-bits
+  twitch-bits-faq s'
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  curl -sS -m 30 -A "$UA" -L "https://www.twitch.tv/p/legal/community-guidelines/"
+  -o cg.html -w "%{http_code'
+- 'bash: путь /tmp/tw'
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  curl -sS -m 30 -A "$UA" -L "https://help.twitch.tv/s/topic/0TO1U000000CjnaWAC/purchase-support"
+  -o ps.html '
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  curl -sS -m 30 --compressed -A "$UA" -L "https://www.twitch.tv/p/legal/community-guidelines/"
+  -o cg2.html -'
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  curl -sS -m 30 --compressed -A "$UA" -L "https://help.twitch.tv/s/article/streamer-benefits"
+  -o sb.html -w '
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  curl -sS -m 30 --compressed -A "$UA" -L "https://help.twitch.tv/s/article/enhanced-broadcasting"
+  -o eb.html'
+- 'bash: путь /tmp/tw'
+- 'bash: сеть: cd /tmp/tw && UA="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+  curl -sS -m 25 --compressed -A "$UA" -L "https://safety.twitch.tv/s/article/Community-Guidelines"
+  -o saf.ht'
+- 'bash: путь /tmp/tw'
+- 'bash: путь /tmp/tw'
+seconds: 532.6
+characters: 5000
+model: glm-5.4
+tool_calls: 40
+tools_used:
+- bash
+- grep
+- read
+- skill
+raw_calls: 3
+tokens:
+  input: 933221
+  output: 14699

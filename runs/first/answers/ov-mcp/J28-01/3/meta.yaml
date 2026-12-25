@@ -1,0 +1,19 @@
+variant: ov-mcp
+scenario: J28-01
+repeat: 3
+started: '2026-12-25T11:13:40+00:00'
+finished: '2026-12-25T11:15:35+00:00'
+failures: []
+rejected: 0
+seconds: 101.0
+characters: 4159
+model: glm-5.4
+tool_calls: 9
+tools_used:
+- mcp__ov-mcp-server__glob
+- mcp__ov-mcp-server__list
+- mcp__ov-mcp-server__read
+raw_calls: 1
+tokens:
+  input: 280901
+  output: 3484

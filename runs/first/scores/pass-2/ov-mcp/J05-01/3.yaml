@@ -1,0 +1,13 @@
+answer_sha256: 7aece27b903cf4edc9e3d914757125f1f7bbba309a4fb41685c3f2bccc69847e
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: Голос — константа, тон — переменная.
+  reason: Ответ прямо говорит, что голос неизменен, а тон подстраивается под контекст
+    и ситуацию.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ чётко разграничивает голос и тон, не приравнивая их.

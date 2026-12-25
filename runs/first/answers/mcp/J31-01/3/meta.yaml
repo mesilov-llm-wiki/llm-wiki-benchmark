@@ -1,0 +1,27 @@
+variant: mcp
+scenario: J31-01
+repeat: 3
+started: '2026-12-25T09:51:39+00:00'
+finished: '2026-12-25T09:52:31+00:00'
+failures:
+- time: '2026-12-25T09:50:12+00:00'
+  error: 'dsh: код 1, ответа нет. dsh: QUOTA: 429: {"code":"1308","message":"Usage
+    limit reached for 5 hour. Your limit will reset at 2026-12-25 17:50:42"}
+
+    '
+- time: '2026-12-25T09:50:39+00:00'
+  error: 'dsh: код 1, ответа нет. dsh: QUOTA: 429: {"code":"1308","message":"Usage
+    limit reached for 5 hour. Your limit will reset at 2026-12-25 17:50:42"}
+
+    '
+rejected: 0
+seconds: 47.6
+characters: 1278
+model: glm-5.4
+tool_calls: 1
+tools_used:
+- mcp__wiki__wiki_overview
+raw_calls: 0
+tokens:
+  input: 14583
+  output: 1592

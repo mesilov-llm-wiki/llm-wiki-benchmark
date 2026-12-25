@@ -1,0 +1,21 @@
+answer_sha256: ac611c84b7f9422e636c07cf932eb62326763ca7a194b92c03f5431c52b72719
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: 'Из них 107 имеют frontmatter (105 `type: Page`, 1 `Glossary`, 1 `Schema`),
+    а 9 — без frontmatter: восемь `index.md` (корневой и семь тематических) и `log.md`.'
+  reason: Ответ называет 116 файлов, 107 stable по умолчанию и 9 без frontmatter.
+- verdict: нет
+  quote: ''
+  reason: Нули по черновикам, заменённым и устаревшим указаны, но об отсутствии ошибок
+    разбора в ответе ничего не сказано.
+- verdict: есть
+  quote: '**1 единица** в `raw/`: `raw/2026-11-30-smm-bible-6786b39/`'
+  reason: Ответ прямо говорит об одной единице источников в raw.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ считает все 116 файлов и прямо оговаривает, что отсутствие сроков
+    не подтверждает свежесть.

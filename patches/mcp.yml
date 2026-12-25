@@ -1,0 +1,9 @@
+# Вариант mcp: MCP-сервер llm-wiki.
+- insert:
+    - id: wiki-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: wiki
+        transport: streamable-http
+        url: !!js process.env.BENCH_MCP_URL
+        failOnStartupError: true
