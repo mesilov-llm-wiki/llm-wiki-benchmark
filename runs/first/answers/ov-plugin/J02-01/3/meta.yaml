@@ -1,0 +1,18 @@
+variant: ov-plugin
+scenario: J02-01
+repeat: 3
+started: '2026-12-25T10:13:19+00:00'
+finished: '2026-12-25T10:14:42+00:00'
+failures: []
+rejected: 0
+seconds: 70.2
+characters: 2641
+model: glm-5.4
+tool_calls: 3
+tools_used:
+- mcp__openviking__read
+- mcp__openviking__search
+raw_calls: 0
+tokens:
+  input: 56150
+  output: 2821

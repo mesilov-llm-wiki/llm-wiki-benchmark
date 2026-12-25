@@ -1,0 +1,23 @@
+variant: ov-mcp
+scenario: J26-01
+repeat: 3
+started: '2026-12-25T11:23:42+00:00'
+finished: '2026-12-25T11:26:38+00:00'
+failures:
+- time: '2026-12-25T11:23:22+00:00'
+  error: нет ответа за 600 с
+rejected: 0
+seconds: 161.3
+characters: 1724
+model: glm-5.4
+tool_calls: 20
+tools_used:
+- mcp__ov-mcp-server__find
+- mcp__ov-mcp-server__grep
+- mcp__ov-mcp-server__list
+- mcp__ov-mcp-server__read
+- mcp__ov-mcp-server__search
+raw_calls: 0
+tokens:
+  input: 362125
+  output: 5731

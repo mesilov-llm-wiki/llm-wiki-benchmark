@@ -1,0 +1,21 @@
+answer_sha256: 112c6c7fef4afc5a69ccafd6c9e471a77c14a42d9cb3bb3af481db35b75d6c72
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: противоречит
+  quote: '**8 файлов без frontmatter** — навигация и журнал'
+  reason: Ответ называет 116 файлов, но указывает 8 файлов без frontmatter вместо
+    9.
+- verdict: нет
+  quote: ''
+  reason: Нули по draft, deprecated и устаревшим названы, но об отсутствии ошибок
+    разбора ничего не сказано, поэтому пункт передан частично.
+- verdict: есть
+  quote: Единица raw одна — [снимок docs/ SMM Bible](raw/2026-11-30-smm-bible-6786b39/README.md)
+  reason: Ответ прямо говорит, что в raw одна единица источников.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ считает все 116 файлов и прямо оговаривает, что отсутствие срока не
+    подтверждает свежесть.

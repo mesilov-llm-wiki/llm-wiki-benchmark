@@ -1,0 +1,21 @@
+answer_sha256: d09b5a199b20a590834f8925ec334b18313e6506731a64215a41a0308bd4143d
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: '| [Эксперименты и проверка гипотез](knowledge/analytics/experiments.md)
+    | Аналитика |
+
+    | [Определения и формулы показателей](knowledge/analytics/metrics.md) | Аналитика
+    |
+
+    | [Рекомендательные алгоритмы площадок](knowledge/platforms/recommendation-algorithms.md)
+    | Площадки |'
+  reason: 'Ответ называет ровно эти три страницы: эксперименты, определения показателей
+    и рекомендательные алгоритмы.'
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ берёт страницы из раздела «Связанные страницы других разделов» самой
+    статьи, а не подбирает их по сходству темы.

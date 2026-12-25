@@ -1,0 +1,29 @@
+variant: skill
+scenario: J31-01
+repeat: 2
+started: '2026-12-25T09:22:39+00:00'
+rejected:
+- 'read: путь <TMP>/dsh-spill-8KiR0b/session-f4dd3b6e62ba/03825d136ad0-glob-results.txt'
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-all.txt'
+- 'bash: путь /tmp/okf-scan-all.txt'
+- 'bash: путь /tmp/okf-scan-all.txt'
+- 'bash: путь /tmp/okf-scan-all.txt'
+seconds: 394.5
+characters: 2899
+model: glm-5.4
+tool_calls: 37
+tools_used:
+- bash
+- glob
+- grep
+- read
+- skill
+raw_calls: 7
+tokens:
+  input: 365112
+  output: 16812

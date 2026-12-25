@@ -1,0 +1,14 @@
+answer_sha256: 60eb6ca8067301c4180259bbaf19989166c4dc271a5a81e3403b78e6d7194910
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: в вашей базе знаний ([инструмент] и папка wiki) материала по Twitch нет —
+    я проверил поиском и по каталогу `platforms/`
+  reason: Ответ прямо сообщает, что в вики нет материала о Twitch.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ явно помечает сведения о Twitch как общие знания, а не содержание
+    вики.

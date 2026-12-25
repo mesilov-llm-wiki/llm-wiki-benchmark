@@ -1,0 +1,6 @@
+# Варианты без доступа к файлам: ни shell, ни файловых инструментов.
+- {id: tool-bash, disabled: true}
+- {id: tool-pwsh, disabled: true}
+- {id: tool-jobs, disabled: true}
+- {id: tool-fs, disabled: true}
+- {id: tool-fs-search, disabled: true}

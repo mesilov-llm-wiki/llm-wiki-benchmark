@@ -1,0 +1,13 @@
+answer_sha256: 02340b28cb43a6d5087052b3bb2df4f2f27e0f161d1d92fbff245638e9a85869
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: в этой wiki нет сведений о Twitch
+  reason: Ответ прямо утверждает, что в вики нет материалов о Twitch.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ не приводит общих сведений о Twitch и явно отделяет материалы о других
+    площадках от Twitch.

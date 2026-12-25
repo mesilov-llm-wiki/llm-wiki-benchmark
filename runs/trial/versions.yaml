@@ -1,0 +1,35 @@
+# Закреплённые версии. Скрипты берут их только отсюда.
+dsh: 0.3.0-rc.4
+model:
+  name: glm-5.4
+  base_url: https://api.z.ai/api/coding/paas/v4
+  reasoning: high
+suite:
+  repository: https://github.com/mesilov-llm-wiki/llm-wiki-tests
+  commit: 1fe4beb
+wiki:
+  repository: https://github.com/mesilov-llm-wiki/hexlet-smm-bible-llm-wiki-example
+  commit: c33a058bb084f3839fe71a820b5d27da046cc95e
+skill:
+  repository: https://github.com/mesilov-llm-wiki/llm-wiki-skill
+  tag: v0.4.3
+mcp:
+  release: v0.4.0
+  image: ghcr.io/mesilov-llm-wiki/mcp@sha256:688577b32cd95b7314207e7f309bdb695e5305b4eb9d7cbc918a5316deb3331d
+openviking:
+  repository: https://github.com/volcengine/OpenViking
+  server: 0.6.0
+  tag: v0.6.0
+  plugin: 1.0.13
+  vlm: glm-4.6v
+embedding:
+  provider: ollama
+  model: bge-m3
+  id: "790764642607"
+  dimension: 1024
+run:
+  parallel: 4
+  repeats: 3
+  timeout_seconds: 600
+  # Плагин OpenViking подключает инструменты асинхронно: вопрос подаётся после паузы.
+  start_delay_seconds: 5

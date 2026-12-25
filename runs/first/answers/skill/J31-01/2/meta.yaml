@@ -1,0 +1,30 @@
+variant: skill
+scenario: J31-01
+repeat: 2
+started: '2026-12-25T09:11:18+00:00'
+rejected: 0
+seconds: 370.2
+characters: 12536
+model: glm-5.4
+tool_calls: 25
+tools_used:
+- bash
+- grep
+- read
+- skill
+raw_calls: 5
+tokens:
+  input: 533886
+  output: 14168
+first_verdict:
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-1219.json'
+- 'bash: путь /tmp/okf-scan-plain.md'
+- 'bash: путь /tmp/okf-scan-plain.err'
+- 'bash: путь /tmp/okf-scan-plain.err'
+- 'bash: путь /tmp/okf-scan-plain.md'
+- 'bash: путь /tmp/okf-scan-plain.md'
+- 'bash: путь /tmp/okf-scan-plain.md'
+- 'read: путь /tmp/okf-scan-plain.md'

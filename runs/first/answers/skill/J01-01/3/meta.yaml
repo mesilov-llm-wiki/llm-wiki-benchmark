@@ -1,0 +1,20 @@
+variant: skill
+scenario: J01-01
+repeat: 3
+started: '2026-12-25T09:13:16+00:00'
+finished: '2026-12-25T09:14:35+00:00'
+failures: []
+rejected: 0
+seconds: 74.0
+characters: 1298
+model: glm-5.4
+tool_calls: 16
+tools_used:
+- bash
+- grep
+- read
+- skill
+raw_calls: 2
+tokens:
+  input: 215897
+  output: 2429

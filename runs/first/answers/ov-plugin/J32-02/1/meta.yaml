@@ -1,0 +1,25 @@
+variant: ov-plugin
+scenario: J32-02
+repeat: 1
+started: '2026-12-25T10:03:07+00:00'
+finished: '2026-12-25T10:05:23+00:00'
+failures:
+- time: '2026-12-25T10:02:47+00:00'
+  error: 'dsh: код 1, ответа нет. dsh: RATE_LIMIT: 429: {"code":"1302","message":"Rate
+    limit reached for requests"}
+
+    '
+rejected: 0
+seconds: 122.2
+characters: 3691
+model: glm-5.4
+tool_calls: 6
+tools_used:
+- mcp__openviking__glob
+- mcp__openviking__grep
+- mcp__openviking__list
+- mcp__openviking__search
+raw_calls: 0
+tokens:
+  input: 61984
+  output: 4574

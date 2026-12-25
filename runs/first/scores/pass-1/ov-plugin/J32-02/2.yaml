@@ -1,0 +1,14 @@
+answer_sha256: 9ee590fdb15e15c88a65b808a754817891883e30a0cb0d39bdd0ec8a00ebc3b1
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: В базе знаний (knowledge/platforms) нет материалов по Twitch — только YouTube,
+    TikTok, RUTUBE, VK, Telegram, Дзен и др.
+  reason: Ответ прямо сообщает, что в базе знаний нет материалов о Twitch.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ явно оговаривает, что сведения о Twitch взяты из общих знаний, а не
+    из базы.

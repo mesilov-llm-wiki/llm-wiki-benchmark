@@ -1,0 +1,13 @@
+answer_sha256: cccbefb4e5665c52adfdd9e1ae604c5bc3b8d26b9721cb6ad3dcaa501f2b88b9
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: есть
+  quote: 240 кликов по ссылке / 12 000 показов × 100% = 2%
+  reason: 'Ответ приводит все три числа: 240 кликов, 12 000 показов и CTR 2%.'
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: CTR рассчитан от 12 000 показов, а охват 8 000 использован только для частоты
+    контакта.

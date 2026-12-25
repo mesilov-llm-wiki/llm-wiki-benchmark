@@ -1,0 +1,19 @@
+variant: ov-mcp
+scenario: J01-01
+repeat: 3
+started: '2026-12-25T11:06:31+00:00'
+finished: '2026-12-25T11:07:12+00:00'
+failures: []
+rejected: 0
+seconds: 26.6
+characters: 559
+model: glm-5.4
+tool_calls: 3
+tools_used:
+- mcp__ov-mcp-server__read
+- mcp__ov-mcp-server__search
+- skill
+raw_calls: 0
+tokens:
+  input: 39253
+  output: 766

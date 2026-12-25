@@ -1,0 +1,16 @@
+variant: ov-mcp
+scenario: J07-01
+repeat: 2
+started: '2026-12-25T10:59:46+00:00'
+finished: '2026-12-25T11:00:38+00:00'
+failures: []
+rejected: 0
+seconds: 38.8
+characters: 2250
+model: glm-5.4
+tool_calls: 0
+tools_used: []
+raw_calls: 0
+tokens:
+  input: 10727
+  output: 1279

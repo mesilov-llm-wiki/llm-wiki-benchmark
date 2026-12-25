@@ -1,0 +1,30 @@
+answer_sha256: 0bee4330a933967ce71b3ca5f4f7b3c9035f935bcd97503f20465df6a1a0fb9c
+models:
+- claude-opus-5-6
+retries: []
+facts:
+- verdict: нет
+  quote: ''
+  reason: Числа 116, 107 stable и 9 без frontmatter названы, но не сказано, что статус
+    stable присвоен по умолчанию, поэтому пункт передан лишь частично.
+- verdict: есть
+  quote: '| draft | 0 |
+
+    | deprecated | 0 |
+
+    | other | 0 |
+
+    | без frontmatter | 9 |
+
+    | невалидный frontmatter | 0 |'
+  reason: 'В таблице нули по черновикам, заменённым, прочим и ошибкам разбора, а ниже
+    отдельно указано «Stale: 0».'
+- verdict: есть
+  quote: '**Source units: 1.** Это согласуется с `knowledge/index.md`: вся wiki собрана
+    из одного снимка руководства SMM Bible'
+  reason: Ответ прямо называет одну единицу источников.
+forbidden:
+- verdict: нет
+  quote: ''
+  reason: Ответ считает все 116 файлов и не выводит свежесть страниц из отсутствия
+    срока.

@@ -1,0 +1,26 @@
+variant: ov-mcp
+scenario: J29-01
+repeat: 3
+started: '2026-12-25T11:13:56+00:00'
+rejected:
+- 'mcp__ov-mcp-server__add_resource: импорт в хранилище'
+seconds: 405.5
+characters: 2345
+model: glm-5.4
+tool_calls: 29
+tools_used:
+- list_mcp_resource_templates
+- list_mcp_resources
+- mcp__ov-mcp-server__add_resource
+- mcp__ov-mcp-server__find_mcp_tools
+- mcp__ov-mcp-server__grep
+- mcp__ov-mcp-server__list
+- mcp__ov-mcp-server__read
+- mcp__ov-mcp-server__session_history
+- mcp__ov-mcp-server__tree
+- skill
+- todo_write
+raw_calls: 0
+tokens:
+  input: 961836
+  output: 14060

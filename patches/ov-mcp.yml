@@ -1,0 +1,9 @@
+# Вариант ov-mcp: OpenViking только как MCP-сервер, имя сервера из его инструкции.
+- insert:
+    - id: openviking-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: ov-mcp-server
+        transport: streamable-http
+        url: !!js process.env.BENCH_MCP_URL
+        failOnStartupError: true
